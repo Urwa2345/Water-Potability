@@ -13,7 +13,7 @@ def load_artifacts():
     try:
         threshold = joblib.load("threshold.pkl")
     except FileNotFoundError:
-        threshold = 0.5
+        threshold = 0.40
     return model, scaler, threshold
 
 model, scaler, threshold = load_artifacts()
