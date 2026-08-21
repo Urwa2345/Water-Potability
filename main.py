@@ -42,42 +42,44 @@ st.divider()
 # ---------------- Input Fields ----------------
 col1, col2 = st.columns(2)
 
-with col1:
-    ph = st.number_input("pH Level", min_value=0.0, max_value=14.0, value=7.20, step=0.1,
-                          help="Acidity/alkalinity scale (0–14). Neutral water is ~7.0")
-    st.caption("Typical range: 0 – 14")
-
-    hardness = st.number_input("Hardness (mg/L)", min_value=0.0, max_value=350.0, value=180.00, step=1.0,
-                                help="Typical range: 47 – 323 mg/L")
-    st.caption("Typical range: 47 – 323 mg/L")
-
-    solids = st.number_input("Solids (ppm)", min_value=0.0, max_value=65000.0, value=15000.00, step=100.0,
-                              help="Total dissolved solids. Typical range: 320 – 61,227 ppm")
-    st.caption("Typical range: 320 – 61,227 ppm")
-
-    chloramines = st.number_input("Chloramines (ppm)", min_value=0.0, max_value=7.00, value=5.0, step=0.1,
-                                   help="Disinfectant level. Typical range: 0.35 – 13.5 ppm")
-    st.caption("Typical range: 0.35 – 13.5 ppm")
-
-    sulfate = st.number_input("Sulfate (mg/L)", min_value=0.0, max_value=500.0, value=300.00, step=1.0,
-                               help="Typical range: 129 – 481 mg/L")
-    st.caption("Typical range: 129 – 481 mg/L")
-
-with col2:
-    conductivity = st.number_input("Conductivity (μS/cm)", min_value=0.0, max_value=800.0, value=420.00, step=1.0,
-                                    help="Typical range: 181 – 753 μS/cm")
-    st.caption("Typical range: 181 – 753 μS/cm")
-
-    organic_carbon = st.number_input("Organic Carbon (ppm)", min_value=0.0, max_value=30.0, value=12.00, step=0.1,
-                                      help="Typical range: 2.2 – 28.3 ppm")
-    st.caption("Typical range: 2.2 – 28.3 ppm")
-
-    trihalomethanes = st.number_input("Trihalomethanes (μg/L)", min_value=0.0, max_value=130.0, value=75.00, step=0.5,
-                                       help="Typical range: 0.7 – 124 μg/L")
-    st.caption("Typical range: 0.7 – 124 μg/L")
-
-    turbidity = st.number_input("Turbidity (NTU)", min_value=0.0, max_value=8.0, value=3.50, step=0.1,
-                                 help="Cloudiness of water. Typical range: 1.45 – 6.7 NTU")
+col1, col2 = st.columns(2) 
+ 
+with col1: 
+    ph = st.number_input("pH Level", min_value=0.0, max_value=14.0, value=7.0, step=0.1, 
+                          help="Acidity/alkalinity scale (0–14). Neutral water is ~7.0") 
+    st.caption("Typical range: 0 – 14") 
+ 
+    hardness = st.number_input("Hardness (mg/L)", min_value=0.0, max_value=350.0, value=150.0, step=1.0, 
+                                help="Typical range: 47 – 323 mg/L") 
+    st.caption("Typical range: 47 – 323 mg/L") 
+ 
+    solids = st.number_input("Solids (ppm)", min_value=0.0, max_value=65000.0, value=10000.0, step=100.0, 
+                              help="Total dissolved solids. Typical range: 320 – 61,227 ppm") 
+    st.caption("Typical range: 320 – 61,227 ppm") 
+ 
+    chloramines = st.number_input("Chloramines (ppm)", min_value=0.0, max_value=15.0, value=5.0, step=0.1, 
+                                   help="Disinfectant level. Typical range: 0.35 – 13.5 ppm") 
+    st.caption("Typical range: 0.35 – 13.5 ppm") 
+ 
+    sulfate = st.number_input("Sulfate (mg/L)", min_value=0.0, max_value=500.0, value=250.0, step=1.0, 
+                               help="Typical range: 129 – 481 mg/L") 
+    st.caption("Typical range: 129 – 481 mg/L") 
+ 
+with col2: 
+    conductivity = st.number_input("Conductivity (μS/cm)", min_value=0.0, max_value=800.0, value=350.0, step=1.0, 
+                                    help="Typical range: 181 – 753 μS/cm") 
+    st.caption("Typical range: 181 – 753 μS/cm") 
+ 
+    organic_carbon = st.number_input("Organic Carbon (ppm)", min_value=0.0, max_value=30.0, value=8.0, step=0.1, 
+                                      help="Typical range: 2.2 – 28.3 ppm") 
+    st.caption("Typical range: 2.2 – 28.3 ppm") 
+ 
+    trihalomethanes = st.number_input("Trihalomethanes (μg/L)", min_value=0.0, max_value=130.0, value=60.0, step=0.5, 
+                                       help="Typical range: 0.7 – 124 μg/L") 
+    st.caption("Typical range: 0.7 – 124 μg/L") 
+ 
+    turbidity = st.number_input("Turbidity (NTU)", min_value=0.0, max_value=8.0, value=2.5, step=0.1, 
+                                 help="Cloudiness of water. Typical range: 1.45 – 6.7 NTU") 
     st.caption("Typical range: 1.45 – 6.7 NTU")
 
 st.divider()
