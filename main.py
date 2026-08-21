@@ -100,12 +100,4 @@ if st.button("🔍 Predict Potability", use_container_width=True):
     st.metric("Model Confidence (Potable)", f"{prob*100:.1f}%")
     st.progress(float(prob))
 
-    with st.expander("See input summary"):
-        st.write({
-            "pH": ph, "Hardness": hardness, "Solids": solids,
-            "Chloramines": chloramines, "Sulfate": sulfate,
-            "Conductivity": conductivity, "Organic Carbon": organic_carbon,
-            "Trihalomethanes": trihalomethanes, "Turbidity": turbidity
-        })
-
 st.divider()
